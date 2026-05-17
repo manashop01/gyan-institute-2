@@ -1,0 +1,3 @@
+# Cloudflare Pages redirect rules
+# No rules needed - Cloudflare Pages natively serves index.html at /
+# and serves .html pages directly. All relative links work correctly.
